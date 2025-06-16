@@ -35,6 +35,8 @@ On first push you'll need to [set up authentication using a personal access toke
 * set up your personal access token
 * cache your personal access token in your keychain
 
+[More information about working with Git](git)
+
 ## If you're working with Ruby
 
 * `brew install rbenv`

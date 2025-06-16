@@ -1,4 +1,4 @@
-This guide shows how I set up and customise a new computer for coding.
+This guide shows how I set up and customise a new Mac for coding.
 
 ## Initial installs
 

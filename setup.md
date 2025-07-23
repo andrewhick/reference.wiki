@@ -95,3 +95,12 @@ For example, you might want to type `be` instead of `bundle exec`:
 
 * Set Finder to show folders at top of window (Finder > Settings > Advanced)
 * Set up tabbing for accessibility testing
+
+## Windows equivalents
+
+* open command prompt (start, cmd)
+* set preferred colours - right click title bar and select Properties
+* try git --version to see if Git is installed or needs updating
+* install / update VS Code
+* install Ruby via [RubyInstaller](https://rubyinstaller.org/)
+* install Node

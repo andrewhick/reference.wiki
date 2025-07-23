@@ -102,5 +102,5 @@ For example, you might want to type `be` instead of `bundle exec`:
 * set preferred colours - right click title bar and select Properties
 * try git --version to see if Git is installed or needs updating
 * install / update VS Code
-* install Ruby via [RubyInstaller](https://rubyinstaller.org/)
-* install Node
+* install Ruby via [RubyInstaller](https://rubyinstaller.org/) (probably don't need MSYS2 addon)
+* install [Node.js](https://nodejs.org/en/download)

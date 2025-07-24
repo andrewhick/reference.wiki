@@ -70,11 +70,14 @@ You can either edit Settings using the user interface or a JSON file. To edit th
 I use the following:
 
 ```json
+   "editor.wordWrap": "on",
    "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
    "workbench.colorCustomizations": {
        "editor.selectionBackground": "#fe3", // makes the current selection more prominent (there's no border option)
        "editor.selectionHighlightBackground": "#660e" // less prominent formatting for words similar to those selected
-   }
+   },
+   "files.autoSave": "afterDelay"
+}
 ```
 
 Also:

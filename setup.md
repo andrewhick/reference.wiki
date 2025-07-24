@@ -1,4 +1,4 @@
-This guide shows how I set up and customise a new Mac for coding.
+This guide shows how I set up and customise a new Mac for coding, as well as some Windows equivalents.
 
 ## Initial installs
 
@@ -70,13 +70,14 @@ You can either edit Settings using the user interface or a JSON file. To edit th
 I use the following:
 
 ```json
-   "editor.wordWrap": "on",
-   "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
+{
+    "editor.wordWrap": "on",
+    "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
    "workbench.colorCustomizations": {
        "editor.selectionBackground": "#fe3", // makes the current selection more prominent (there's no border option)
        "editor.selectionHighlightBackground": "#660e" // less prominent formatting for words similar to those selected
-   },
-   "files.autoSave": "afterDelay"
+    },
+    "files.autoSave": "afterDelay"
 }
 ```
 
@@ -101,9 +102,9 @@ For example, you might want to type `be` instead of `bundle exec`:
 
 ## Windows equivalents
 
-* open command prompt (start, cmd)
-* set preferred colours - right click title bar and select Properties
-* try git --version to see if Git is installed or needs updating
 * install / update VS Code
+* open command prompt (start, cmd) or PowerShell
+* set preferred layout - in cmd, right click title bar and select Properties
+* try `git --version` to see if Git is installed or needs updating
 * install Ruby via [RubyInstaller](https://rubyinstaller.org/) (probably don't need MSYS2 addon)
-* install [Node.js](https://nodejs.org/en/download)
+* install [Node.js](https://nodejs.org/en/download). This includes installing `chocolatey` which is similar to Homebrew on Mac.

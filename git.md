@@ -183,6 +183,14 @@ To fix this for the Code editor, follow the "[launching from the command line](h
 
 It's very easy to make mistakes in Git, but they can usually be corrected.
 
+### Reset a local file back to main
+
+If there are edits in a local file and you want to quickly revert it to main, you can [checkout the main version of that file](https://stackoverflow.com/questions/37972753/git-reset-single-file-in-feature-branch-to-be-the-same-as-in-master-main):
+
+```bash
+git checkout main path/to/file
+```
+
 ### Amend the previous commit
 
 To overwrite the previous commit without making further changes:
@@ -207,6 +215,28 @@ If this happens and you still want to revert the changes, you need to force push
 git push --force -u origin your-branch-name
 # or
 git push -f -u origin your-branch-name
+```
+
+### Remove files that were incorrectly pushed
+
+If you've accidentally changed a file, and committed and pushed the changes, you can [remove that file from the push](https://stackoverflow.com/questions/18357511/git-remove-committed-file-after-push) as follows:
+
+```bash
+git checkout HEAD^ -- /path/to/file # allows you to revert the changes from a particular file
+git commit --amend --no-edit # amends the previous commit (as above)
+git push -f -u origin your-branch-name # force pushes the change (as above)
+```
+
+### Remove commits from a pull request
+
+If you have started from the wrong base, your pull request commit history may end up with incorrect commits from other work you have been doing. It is possible to [remove commits from a pull request](https://stackoverflow.com/questions/36168839/how-to-remove-commits-from-a-pull-request) with:
+
+```bash
+git checkout my-pull-request-branch
+git rebase -i HEAD~n # where n is the number of last commits you want to include in interactive rebase.
+# In your code editor, replace pick with drop for commits you want to discard. (There's more context on this in the link).
+# Save and exit.
+git push --force-with-lease
 ```
 
 ### Stage only some of your changes
@@ -248,25 +278,3 @@ Co-authored-by: co.author@example.com>"
 ### View recent commit log
 
 Type `git log -x` where x is the number of previous commits you want to view
-
-### Remove files that were incorrectly pushed
-
-If you've accidentally changed a file, and committed and pushed the changes, you can [remove that file from the push](https://stackoverflow.com/questions/18357511/git-remove-committed-file-after-push) as follows:
-
-```bash
-git checkout HEAD^ -- /path/to/file # allows you to revert the changes from a particular file
-git commit --amend --no-edit # amends the previous commit (as above)
-git push -f -u origin your-branch-name # force pushes the change (as above)
-```
-
-### Remove commits from a pull request
-
-If you have started from the wrong base, your pull request commit history may end up with incorrect commits from other work you have been doing. It is possible to [remove commits from a pull request](https://stackoverflow.com/questions/36168839/how-to-remove-commits-from-a-pull-request) with:
-
-```bash
-git checkout my-pull-request-branch
-git rebase -i HEAD~n # where n is the number of last commits you want to include in interactive rebase.
-# In your code editor, replace pick with drop for commits you want to discard. (There's more context on this in the link).
-# Save and exit.
-git push --force-with-lease
-```

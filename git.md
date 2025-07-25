@@ -126,7 +126,7 @@ You can then:
 
 If your colleagues suggest changes, then you can make these, commit and push to the branch in the same way that you did before, double-checking that your tests still pass.
 
-### Merging your code
+### Merge your code
 
 Once your colleagues are happy with the code and all automated checks pass, you can then `squash and merge` the code on the pull request page.
 
@@ -155,11 +155,13 @@ git checkout main path/to/file
 
 ### Exclude a file from a commit
 
-Alternatively, if you want to keep the edits you've made from a file that you've added (via `git add`) but you want to exclude it from your current commit, use:
+Alternatively, if you want to keep the edits you've made from a file that you've added (via `git add`) but you want to [exclude it from your current commit](https://stackoverflow.com/questions/1505948/how-do-i-remove-a-single-file-from-the-staging-area-undo-git-add), use:
 
 ```bash
 git reset HEAD -- path/to/file
 ```
+
+This effectively reverses your `add` statement.
 
 ### Amend the previous commit
 

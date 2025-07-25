@@ -141,47 +141,9 @@ git pull
 
 You should then switch to a new branch when you start a new piece of work.
 
-### If things go wrong
+## Fixing errors
 
-Sometimes, Git and your computer can get out of sync. If you're certain that the "remote" (online) version of the code is correct (make a backup if unsure), then use the following:
-
-```bash
-git fetch origin
-git reset --hard origin/main
-```
-
-Committing little and often, and keeping your pull requests small are the safest ways to prevent things going wrong.
-
-## Masking passwords
-
-Never publish passwords or any other sensitive data to GitHub. Even if you remove them later, GitHub stores all old versions of code, so they're still accessible.
-
-As automated tests often rely on login details however, you need a way to send passwords to your tests. How you do this depends on your framework, but there are two main methods:
-
-### Method 1: Environment variables
-
-Your framework may allow you to pass in passwords as environment variables to your test. On a Mac, this means updating your .bash_profile file to include the variables, and calling them from your tests.
-
-### Method 2: Exclude the config file from Git
-
-You can put passwords in a config file, then set a .gitignore file in your repository to exclude your config files from commits.
-
-Whichever method you use, speak to a colleague who has done something similar, who can advise on the best way to do this.
-
-### Ensure you can run Code from the shell (Terminal)
-
-When carrying out certain commands, like rebase, you may get an error as follows:
-
-```
-hint: Waiting for your editor to close the file... code --wait --disable-extensions: code: command not found
-error: There was a problem with the editor 'code --wait --disable-extensions'.
-```
-
-To fix this for the Code editor, follow the "[launching from the command line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line)" steps.
-
-## Other things you can do
-
-It's very easy to make mistakes in Git, but they can usually be corrected.
+It's very easy to make mistakes in Git, but they can usually be corrected. In general, committing little and often, and keeping your pull requests small are the safest ways to prevent things going wrong.
 
 ### Reset a local file back to main
 
@@ -189,6 +151,14 @@ If there are edits in a local file and you want to quickly revert it to main, yo
 
 ```bash
 git checkout main path/to/file
+```
+
+### Exclude a file from a commit
+
+Alternatively, if you want to keep the edits you've made from a file that you've added (via `git add`) but you want to exclude it from your current commit, use:
+
+```bash
+git reset HEAD -- path/to/file
 ```
 
 ### Amend the previous commit
@@ -238,6 +208,44 @@ git rebase -i HEAD~n # where n is the number of last commits you want to include
 # Save and exit.
 git push --force-with-lease
 ```
+
+### Hard reset
+
+Sometimes, Git and your computer can get out of sync. If you're certain that the "remote" (online) version of the code is correct (make a backup if unsure), then use the following:
+
+```bash
+git fetch origin
+git reset --hard origin/main
+```
+
+### Ensure you can run Code from the shell (Terminal)
+
+When carrying out certain commands, like rebase, you may get an error as follows:
+
+```
+hint: Waiting for your editor to close the file... code --wait --disable-extensions: code: command not found
+error: There was a problem with the editor 'code --wait --disable-extensions'.
+```
+
+To fix this for the Code editor, follow the "[launching from the command line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line)" steps.
+
+## Masking passwords
+
+Never publish passwords or any other sensitive data to GitHub. Even if you remove them later, GitHub stores all old versions of code, so they're still accessible.
+
+As automated tests often rely on login details however, you need a way to send passwords to your tests. How you do this depends on your framework, but there are two main methods:
+
+### Method 1: Environment variables
+
+Your framework may allow you to pass in passwords as environment variables to your test. On a Mac, this means updating your .bash_profile file to include the variables, and calling them from your tests.
+
+### Method 2: Exclude the config file from Git
+
+You can put passwords in a config file, then set a .gitignore file in your repository to exclude your config files from commits.
+
+Whichever method you use, speak to a colleague who has done something similar, who can advise on the best way to do this.
+
+## Other things you can do
 
 ### Stage only some of your changes
 

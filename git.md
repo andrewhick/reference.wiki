@@ -181,6 +181,8 @@ To fix this for the Code editor, follow the "[launching from the command line](h
 
 ## Other things you can do
 
+It's very easy to make mistakes in Git, but they can usually be corrected.
+
 ### Amend the previous commit
 
 To overwrite the previous commit without making further changes:
@@ -246,6 +248,16 @@ Co-authored-by: co.author@example.com>"
 ### View recent commit log
 
 Type `git log -x` where x is the number of previous commits you want to view
+
+### Remove files that were incorrectly pushed
+
+If you've accidentally changed a file, and committed and pushed the changes, you can remove that file from the push as follows:
+
+```bash
+git checkout HEAD^ -- /path/to/file # allows you to revert the changes from a particular file
+git commit --amend --no-edit # amends the previous commit (as above)
+git push -f -u origin your-branch-name # force pushes the change (as above)
+```
 
 ### Remove commits from a pull request
 

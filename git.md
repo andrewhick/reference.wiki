@@ -251,7 +251,7 @@ Type `git log -x` where x is the number of previous commits you want to view
 
 ### Remove files that were incorrectly pushed
 
-If you've accidentally changed a file, and committed and pushed the changes, you can remove that file from the push as follows:
+If you've accidentally changed a file, and committed and pushed the changes, you can [remove that file from the push](https://stackoverflow.com/questions/18357511/git-remove-committed-file-after-push) as follows:
 
 ```bash
 git checkout HEAD^ -- /path/to/file # allows you to revert the changes from a particular file
@@ -265,8 +265,8 @@ If you have started from the wrong base, your pull request commit history may en
 
 ```bash
 git checkout my-pull-request-branch
-git rebase -i HEAD~n // where n is the number of last commits you want to include in interactive rebase.
-// In your code editor, replace pick with drop for commits you want to discard.
-// Save and exit.
+git rebase -i HEAD~n # where n is the number of last commits you want to include in interactive rebase.
+# In your code editor, replace pick with drop for commits you want to discard. (There's more context on this in the link).
+# Save and exit.
 git push --force-with-lease
 ```

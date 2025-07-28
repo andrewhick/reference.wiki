@@ -71,13 +71,23 @@ I use the following:
 
 ```json
 {
+    "editor.tabSize": 2,
+    "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
+    "editor.scrollBeyondLastLine": false,
     "editor.wordWrap": "on",
     "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
-   "workbench.colorCustomizations": {
-       "editor.selectionBackground": "#fe3", // makes the current selection more prominent (there's no border option)
-       "editor.selectionHighlightBackground": "#660e" // less prominent formatting for words similar to those selected
+    "files.autoSave": "afterDelay",
+    "workbench.colorCustomizations": {
+        "editorBracketMatch.background": "#00ff",
+        "editorBracketMatch.border": "#00ff",
+        "editor.selectionBackground": "#26cf", // makes the current selection more prominent (there's no border option)
+        "editor.selectionHighlightBackground": "#000e", // less prominent formatting for words similar to those selected
+        "editor.selectionHighlightBorder": "#ccfe" // less prominent formatting for words similar to those selected
     },
-    "files.autoSave": "afterDelay"
+    "update.showReleaseNotes": false,
+    "workbench.editor.tabSizing": "shrink",
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.colorTheme": "Tomorrow Night Blue"
 }
 ```
 

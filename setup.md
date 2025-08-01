@@ -72,30 +72,33 @@ I use the following:
 ```json
 {
     "editor.tabSize": 2,
-    "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
     "editor.scrollBeyondLastLine": false,
     "editor.wordWrap": "on",
-    "editor.occurrencesHighlight": "off", // this stops similar words being highlighted when you click them)
+    "explorer.confirmDelete": false,
     "files.autoSave": "afterDelay",
+    "files.enableTrash": false,
+    "editor.selectionHighlight": true,
+    "editor.occurrencesHighlight": "off", // stops similar words being highlighted on click
+    "update.showReleaseNotes": false,
     "workbench.colorCustomizations": {
         "editorBracketMatch.background": "#00ff",
         "editorBracketMatch.border": "#00ff",
-        "editor.selectionBackground": "#26cf", // makes the current selection more prominent (there's no border option)
+        "editor.selectionBackground": "#26cf", // makes the current selection more prominent
         "editor.selectionHighlightBackground": "#000e", // less prominent formatting for words similar to those selected
-        "editor.selectionHighlightBorder": "#ccfe" // less prominent formatting for words similar to those selected
+        "editor.selectionHighlightBorder": "#ccfc" // less prominent formatting for words similar to those selected
     },
-    "update.showReleaseNotes": false,
+    "workbench.colorTheme": "Tomorrow Night Blue",
     "workbench.editor.tabSizing": "shrink",
-    "workbench.iconTheme": "vscode-icons",
-    "workbench.colorTheme": "Tomorrow Night Blue"
+    "workbench.iconTheme": "vscode-icons"
 }
 ```
 
-Also:
+Extensions you might want to install:
 
-* ensure you can run Code from the shell (command line): https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line (needed for interactive commands like rebase).
-* enable Autosave - via settings, default delay is 1 second
-* word wrap by default (settings > user > text editor > Word Wrap)
+* language interpreters for the languages you're working with
+* vscode-icons: adds nice icons.
+
+Also it might be useful to run Code from the shell (command line): https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line (needed for interactive commands like rebase).
 
 ## To make shortcuts in Terminal
 
@@ -116,5 +119,5 @@ For example, you might want to type `be` instead of `bundle exec`:
 * open command prompt (start, cmd) or PowerShell
 * set preferred layout - in cmd, right click title bar and select Properties
 * try `git --version` to see if Git is installed or needs updating
-* install Ruby via [RubyInstaller](https://rubyinstaller.org/) (probably don't need MSYS2 addon)
+* install Ruby via [RubyInstaller](https://rubyinstaller.org/) (the MSYS2 addon is useful to help install things)
 * install [Node.js](https://nodejs.org/en/download). This includes installing `chocolatey` which is similar to Homebrew on Mac.

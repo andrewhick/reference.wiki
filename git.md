@@ -249,6 +249,10 @@ Whichever method you use, speak to a colleague who has done something similar, w
 
 ## Other things you can do
 
+### Stash your work
+
+If you need to switch between branches, you may be prompted to `stash` your work on that branch so that you don't lose your work. Use `git stash` to store your changes, and `git stash pop` to get them back again.
+
 ### Stage only some of your changes
 
 If you have made some changes but wish to split them across multiple commits, then you can select each change and decide whether to stage it individually for your next commit. Do this by:

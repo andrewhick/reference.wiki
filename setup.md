@@ -89,7 +89,7 @@ I use the following:
     },
     "workbench.colorTheme": "Tomorrow Night Blue",
     "workbench.editor.tabSizing": "shrink",
-    "workbench.iconTheme": "vscode-icons"
+    "workbench.iconTheme": "vscode-icons" // requires extension
 }
 ```
 

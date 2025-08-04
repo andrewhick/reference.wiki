@@ -191,16 +191,6 @@ git push --force -u origin your-branch-name
 git push -f -u origin your-branch-name
 ```
 
-### Remove files that were incorrectly pushed
-
-If you've accidentally changed a file, and committed and pushed the changes, you can [remove that file from the push](https://stackoverflow.com/questions/18357511/git-remove-committed-file-after-push) as follows:
-
-```bash
-git checkout HEAD^ -- /path/to/file # allows you to revert the changes from a particular file
-git commit --amend --no-edit # amends the previous commit (as above)
-git push -f -u origin your-branch-name # force pushes the change (as above)
-```
-
 ### Remove commits from a pull request
 
 If you have started from the wrong base, your pull request commit history may end up with incorrect commits from other work you have been doing. It is possible to [remove commits from a pull request](https://stackoverflow.com/questions/36168839/how-to-remove-commits-from-a-pull-request) with:
@@ -208,7 +198,7 @@ If you have started from the wrong base, your pull request commit history may en
 ```bash
 git checkout my-pull-request-branch
 git rebase -i HEAD~n # where n is the number of last commits you want to include in interactive rebase.
-# In your code editor, replace pick with drop for commits you want to discard. (There's more context on this in the link).
+# This should open your code editor. There, replace "pick" with "drop" for commits you want to discard. (There's more context on this in the link).
 # Save and exit.
 git push --force-with-lease
 ```
@@ -294,3 +284,15 @@ Co-authored-by: co.author@example.com>"
 ### View recent commit log
 
 Type `git log -x` where x is the number of previous commits you want to view
+
+## Things I haven't got to work yet
+
+### Remove files that were incorrectly pushed
+
+If you've accidentally changed a file, and committed and pushed the changes, you can [remove that file from the push](https://stackoverflow.com/questions/18357511/git-remove-committed-file-after-push) as follows:
+
+```bash
+git checkout HEAD^ -- /path/to/file # allows you to revert the changes from a particular file
+git commit --amend --no-edit # amends the previous commit (as above)
+git push -f -u origin your-branch-name # force pushes the change (as above)
+```

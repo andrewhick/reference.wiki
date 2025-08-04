@@ -90,7 +90,7 @@ The following steps add any new files, check the status,  commit the changes wit
 ```bash
 git add -A
 git status
-git commit -a -m "Add a new accessibility page"
+git commit -m "Add a new accessibility page"
 git push -u origin feature/add-accessibility-page
 git status
 ```
@@ -101,6 +101,8 @@ Some abbreviations:
 * `-a` means "all modified or deleted files"
 * `.` means "any changed files"
 * `-u` means "upstream" - this ensures that the new branch you've created gets copied to GitHub.
+
+If you want to commit all modified files at once and skip the `add` step, you can add a flag like `-a` to the commit, for example `git commit -am "Add a new accessibility page"`. However, this can make it easy for you to commit files that aren't part of your current work.
 
 ### Create a pull request
 

@@ -63,6 +63,14 @@ If things don't work, then a combination of the following might help:
 
 * `brew install node`
 
+## If you're working with Python
+
+[The right way to install Python on a Mac](https://medium.com/marvelous-mlops/the-rightway-to-install-python-on-a-mac-f3146d9d9a32)
+
+```bash
+brew install pyenv pyenv-virtualenv
+```
+
 ## Customise VS Code
 
 You can either edit Settings using the user interface or a JSON file. To edit the JSON file, open settings and look for then look for an icon in the top right (curled arrow pointing at document) which opens the custom settings.json file.

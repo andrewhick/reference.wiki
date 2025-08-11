@@ -69,6 +69,7 @@ If things don't work, then a combination of the following might help:
 
 ```bash
 brew install pyenv pyenv-virtualenv
+pyenv install x.x.x
 ```
 
 ## Customise VS Code

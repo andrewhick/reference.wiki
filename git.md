@@ -2,9 +2,17 @@ This page covers how I use Git and [GitHub](https://github.com) to edit and coll
 
 Git is a tool used to store open-source code (such as test suites) and allow people to collaborate on it.
 
-It helps you create a copy (branch) of existing code, make changes to it, commit (save) them, push them back to GitHub, get the changes reviewed via a pull request, then merge them into the main code.
+Broadly what it helps you do is to:
+
+* create a copy (branch) of existing code
+* make changes to it
+* commit (save) the changes
+* push them back to GitHub
+* get the changes reviewed by raising a "pull request"
+* merge the changes into the main code branch
 
 Some terminology:
+
 * **Git** is the core version control system that you access through your command prompt.
 * **GitHub** is the website which shows everyone's code, and manages pull requests.
 * **GitHub Desktop** is the (optional) desktop app that makes it easier to work with your project without using the command prompt.
@@ -27,7 +35,7 @@ Once you have these, then:
 
 * [Install and set up Git on your machine](https://www.atlassian.com/git/tutorials/install-git). Alternatively, there are some useful [Mac-specific setup instructions from Alan Cruikshanks](https://github.com/Cruikshanks/mac-setup/blob/main/git.md).
 * Certain actions, such as pushing code to GitHub, will prompt you to log in. If this is your first time doing so, you'll need to set up a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or use an alternative method of logging in. When prompted for a password, use the token you have generated instead.
-* Navigate to the root folder in your command line with `cd ~`
+* Navigate to the root folder in your command line / terminal with `cd ~`
 * Create and navigate to a projects folder: `mkdir projects` and `cd projects`
 * Copy the latest code from the repository you're working with. For example, `git clone https://github.com/andrewhick/qa-test.git`
 * Navigate to the repository folder: `cd qa-test`
@@ -42,7 +50,7 @@ You should now be ready to start work on a repository.
 
 ## Updating your code through GitHub
 
-These are the most common steps for updating a test repository, using the command prompt. The examples assume that you're working on a branch called `feature/add-accessibility-page` in the `qa-test` repository, which is in your local `projects` folder.
+These are the most common steps for updating a test repository, using the command prompt. The examples assume that you're working on a branch called `add-accessibility-page` in the `qa-test` repository, which is in your local `projects` folder.
 
 ### Make sure you have the latest code
 
@@ -57,12 +65,12 @@ This doesn't overwrite any code you've already written on your machine. If you d
 
 ### Set up a new branch
 
-Think of a descriptive name for the branch based on what you're planning to work on, for example, "feature/add-accessibility-page".
+Think of a descriptive name for the branch based on what you're planning to work on, for example, "add-accessibility-page".
 
 The easiest way to create a branch is:
 
 ```bash
-git checkout -b "feature/add-accessibility-page"
+git checkout -b add-accessibility-page
 ```
 
 When you next commit and push upstream, this will create a copy of that branch on GitHub.
@@ -70,9 +78,9 @@ When you next commit and push upstream, this will create a copy of that branch o
 If you've already created the branch via GitHub, then you'll need to ensure that the changes you make on your machine stay in sync with the changes on the same branch in Git:
 
 ```bash
-git checkout -b feature/add-accessibility-page
+git checkout -b add-accessibility-page
 git pull
-git branch --set-upstream-to=origin/feature/add-accessibility-page
+git branch --set-upstream-to=origin/add-accessibility-page
 ```
 
 The `git pull` in the middle is useful because it prompts you to do the "set upstream" step afterwards.
@@ -91,7 +99,7 @@ The following steps add any new files, check the status,  commit the changes wit
 git add -A
 git status
 git commit -m "Add a new accessibility page"
-git push -u origin feature/add-accessibility-page
+git push -u origin add-accessibility-page
 git status
 ```
 

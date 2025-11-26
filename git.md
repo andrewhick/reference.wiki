@@ -293,6 +293,10 @@ Co-authored-by: co.author@example.com>"
 
 Type `git log -x` where x is the number of previous commits you want to view
 
+### Set up a GitHub Pages site
+
+Go to [GitHub Pages](github-pages).
+
 ## Things I haven't got to work yet
 
 ### Remove files that were incorrectly pushed

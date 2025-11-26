@@ -18,7 +18,7 @@ Follow the GitHub guidance on [Creating a GitHub Pages site](https://docs.github
 Site setup in brief:
 
 * Create a new repository for your username or organisation, for example `andrewhick / andrewhick.github.io`
-* Create a readable webpage in the root directory, like a `README.md` or `index.html` file - this will appear as your homepage (for example, [andrewhick.github.io](https://andrewhick.github.io))
+* Create a readable webpage in the root directory, like an `index.html` file - this will appear as your homepage (for example, [andrewhick.github.io](https://andrewhick.github.io)). If there's no `index.html` file, a `README.md` file will also work.
 * Specify that you want to publish from the `main` branch - see [Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 Then, under the default configuration, when you make changes to `main`, a GitHub Action will run to publish your page.
@@ -57,7 +57,7 @@ Here is a really basic `index.html` file you can use to start you off.
 To deploy to GitHub pages from a separate repository, for example `pages-test`, follow GitHub's guidance on [Creating a repository for your site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site#creating-a-repository-for-your-site).
 
 * Set up your repository, for example `andrewhick / pages-new`
-* Create a readable webpage in the root directory, like a `README.md` or `index.html` file - this will appear as the main page for that subdomain (for example, [andrewhick.github.io/pages-new](https://andrewhick.github.io/pages-new))
+* Create a readable webpage in the root directory, like an `index.html` file - this will appear as the main page for that subdomain (for example, [andrewhick.github.io/pages-new](https://andrewhick.github.io/pages-new))
 * Specify that you want to publish from the `main` branch - see [Configuring a publishing source for your GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## Set up a redirect
@@ -82,7 +82,7 @@ If you rename a GitHub repository, any [links to the main GitHub repository will
 
 However, any GitHub Pages sites will not automatically update. You will need to set up a redirect on GitHub Pages yourself.
 
-The following instructions assume that you are renaming a repository from `pages-old` to `pages-new`, and that you're using the default configurations of GitHub Pages and Actions.
+The following instructions assume that you are renaming a repository from `pages-old` to `pages-new` on the site `example.github.io`, and that you're using the default configurations of GitHub Pages and Actions.
 
 1. Within the `pages-old` repository, prepare a pull request to reflect the name change. For example, make sure that all the content, URLs and the site configuration reflect the new name.
 2. Within the `example.github.io` repository, start working on a pull request.

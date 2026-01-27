@@ -18,12 +18,18 @@ The following properties are shared between elements.
 
 * **fill**: Specify a colour to fill a shape with, such as `#dd0`, `none` or other values
 * **stroke**: Specify a stroke colour for a shape, such as `#222` or other values
+* **stroke-dasharray**: create a dotted line by specifying how many pixels are "on" and how many are "off" in the dotted pattern 
+* **stroke-linecap**: TO DO add values `round`
+* **stroke-width**: how wide a stroke is in pixels
 
 ### Lines
 
 ```HTML
 <line x1="80" y1="80" x2="200" y2="200" stroke="#222" stroke-width="1"/>
 ```
+
+* **x1,y1**: coordinates of the start of the line
+* **x2,y2**: coordinates of the end of the line
 
 ### Rectangles
 
@@ -85,6 +91,8 @@ For arcs, don't specify a centre, specify start and end points!
 <text x="50" y="50" font-size="24" fill="#000" text-anchor="middle">hello</text>
 ```
 
+* **x**: the x-coordinates of the start, middle or end of the text depending on the value of `text-anchor`
+* **y**: the y-coordinate of the baseline of the text
 * **font-size**: the font size in SVG pixels
 * **text-anchor**: whether the coordinates refer to the text `start`, `middle` or `end`
 
@@ -93,6 +101,16 @@ For arcs, don't specify a centre, specify start and end points!
 TO DO: work out which properties (that I've used) can be replicated in CSS
 
 TO DO: SVG1 doesn't allow all properties to be specified in a stylesheet. Make a note about SVG2.
+
+## Reuse
+
+### Groups
+
+TO DO
+
+### Symbols
+
+TO DO
 
 ## Guides
 

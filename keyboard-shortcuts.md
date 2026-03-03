@@ -30,7 +30,7 @@ On this page, when keys are listed together, it means press them at the same tim
 |cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
 |move to next text field|**tab**|**tab**|To move to the previous field, use: **shift tab**|
 |open a file|**cmd O**|**enter**||
-|paste|cmd V|ctrl V|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text|
+|paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text|
 |redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z**|
 |rename a file|**enter**|**F2** or **fn F2**||
 |select all|**cmd A**|**ctrl A**||
@@ -40,8 +40,8 @@ On this page, when keys are listed together, it means press them at the same tim
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|add link|**cmd K**|**ctrl K**|Doesn't work in Slack or Microsoft Word.|
-|add new line without sending a message|**shift enter**|**shift enter**||
+|add link|**cmd K**|**ctrl K**|Doesn't work in Slack.|
+|add new line to a message without sending it|**shift enter**|**shift enter**||
 |delete next character|**fn backspace**|**delete**||
 |delete next word|**fn shift backspace TODO|**ctrl delete**||
 |move cursor back or forwards one word|TODO|ctrl left/right||
@@ -50,10 +50,25 @@ On this page, when keys are listed together, it means press them at the same tim
 |paste without formats|**cmd shift V**|**ctrl shift V**|Sometimes on a Mac you need to use cmd alt shift V.|
 |select previous/next word|TODO|ctrl shift left/right||
 
+## Chrome
+
+|Action|Mac|Windows|Comments|
+|---|---|---|---|
+|bookmark the page|**cmd D**|**ctrl D**|||
+|full screen|TODO|**F11** or **fn F11**||
+|go back or forwards|TODO|**alt left/right**||
+|move tab left/right|TODO|**ctrl shift page up/down**||
+|open link in new tab in the background|**cmd enter**|**ctrl enter**||
+|open link in new tab and switch to it|**cmd shift enter**|**ctrl shift enter**||
+|new tab|**cmd T**|**ctrl T**||
+|switch to previous or next tab|TODO|**ctrl page up/down**||
+|switch to tab 1-8|**cmd 1-8**|**ctrl 1-8**||
+|switch to final tab|**cmd 9**|**ctrl 9**||
+
 ## Spreadsheets
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|add new line in a cell||**alt enter**||
+|add new line in a cell|TODO|**alt enter**||
 |copy cell downwards|**cmd D**|**ctrl D**||
 |copy cell to the right|**cmd R**|**ctrl R**||

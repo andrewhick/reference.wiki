@@ -10,6 +10,7 @@ On a Mac, the most common modifier keys are:
 * Control, also written ctrl or ^
 * Alt, also written option, opt or ⌥
 * Shift, also written ⇧
+* Function, also written fn
 
 On Windows, the most common modifier keys are:
 
@@ -17,6 +18,7 @@ On Windows, the most common modifier keys are:
 * Alt
 * Shift, also written ⇧
 * Windows, also written Start or ⊞
+* Function, also written fn
 
 On this page, when keys are listed together, it means press them at the same time (for example, ctrl C). If they're separated by commas then press them one after the other.
 
@@ -24,17 +26,34 @@ On this page, when keys are listed together, it means press them at the same tim
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|Copy|cmd C|ctrl C||
-|Cut|cmd X|ctrl X|To cut and paste in Mac Finder, use Cmd X, Cmd Opt V|
-|Move to next text field|tab|tab|Use shift tab to move to the previous field|
-|Paste|cmd V|ctrl V|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically paste the k|
-|Paste without formats|cmd shift V|ctrl shift V|Sometimes on a Mac you need to use cmd alt shift V|.
-|Select all|cmd A|ctrl A||
+|copy|**cmd C**|**ctrl C**||
+|cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
+|move to next text field|**tab**|**tab**|To move to the previous field, use: **shift tab**|
+|open a file|**cmd O**|**enter**||
+|paste|cmd V|ctrl V|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text|
+|redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z**|
+|rename a file|**enter**|**F2** or **fn F2**||
+|select all|**cmd A**|**ctrl A**||
+|undo|**cmd Z**|**ctrl Z**||
 
 ## Editing text
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|Move cursor back or forwards one word|TODO|ctrl left/right|||
-|Move cursor to start or end of line|TODO|home or end|Often the up or down key works too.|
-|Select previous/next word|TODO|ctrl shift left/right||
+|add link|**cmd K**|**ctrl K**|Doesn't work in Slack or Microsoft Word.|
+|add new line without sending a message|**shift enter**|**shift enter**||
+|delete next character|**fn backspace**|**delete**||
+|delete next word|**fn shift backspace TODO|**ctrl delete**||
+|move cursor back or forwards one word|TODO|ctrl left/right||
+|move cursor to start or end of line|TODO|**home/end**|Often the up or down key works too.|
+|move to start or end of text|TODO|**ctrl home/end**||
+|paste without formats|**cmd shift V**|**ctrl shift V**|Sometimes on a Mac you need to use cmd alt shift V.|
+|select previous/next word|TODO|ctrl shift left/right||
+
+## Spreadsheets
+
+|Action|Mac|Windows|Comments|
+|---|---|---|---|
+|add new line in a cell||**alt enter**||
+|copy cell downwards|**cmd D**|**ctrl D**||
+|copy cell to the right|**cmd R**|**ctrl R**||

@@ -26,6 +26,7 @@ On this page, when keys are listed together, it means press them at the same tim
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
+|close (quit) app|**cmd Q**|**alt F4**||
 |copy|**cmd C**|**ctrl C**||
 |cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
 |move to next text field|**tab**|**tab**|To move to the previous field, use: **shift tab**|
@@ -43,7 +44,7 @@ On this page, when keys are listed together, it means press them at the same tim
 |add link|**cmd K**|**ctrl K**|Doesn't work in Slack.|
 |add new line to a message without sending it|**shift enter**|**shift enter**||
 |delete next character|**fn backspace**|**delete**||
-|delete next word|**fn shift backspace TODO|**ctrl delete**||
+|delete next word|**fn shift backspace** TODO|**ctrl delete**||
 |move cursor back or forwards one word|TODO|ctrl left/right||
 |move cursor to start or end of line|TODO|**home/end**|Often the up or down key works too.|
 |move to start or end of text|TODO|**ctrl home/end**||
@@ -54,13 +55,15 @@ On this page, when keys are listed together, it means press them at the same tim
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|bookmark the page|**cmd D**|**ctrl D**|||
+|bookmark the page|**cmd D**|**ctrl D**||
+|close window/tab|**cmd W**|**ctrl W**||
 |full screen|TODO|**F11** or **fn F11**||
 |go back or forwards|TODO|**alt left/right**||
 |move tab left/right|TODO|**ctrl shift page up/down**||
 |open link in new tab in the background|**cmd enter**|**ctrl enter**||
 |open link in new tab and switch to it|**cmd shift enter**|**ctrl shift enter**||
 |new tab|**cmd T**|**ctrl T**||
+|reopen tab|**cmd shift T**|**ctrl shift T**||
 |switch to previous or next tab|TODO|**ctrl page up/down**||
 |switch to tab 1-8|**cmd 1-8**|**ctrl 1-8**||
 |switch to final tab|**cmd 9**|**ctrl 9**||

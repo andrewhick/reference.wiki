@@ -31,25 +31,32 @@ On this page, when keys are listed together, it means press them at the same tim
 |cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
 |move to next text field|**tab**|**tab**|To move to the previous field, use: **shift tab**|
 |open a file|**cmd O**|**enter**||
-|paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text|
+|paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text.|
 |redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z**|
 |rename a file|**enter**|**F2** or **fn F2**||
 |select all|**cmd A**|**ctrl A**||
 |undo|**cmd Z**|**ctrl Z**||
+|zoom in|**cmd +** or **cmd =**|**ctrl +** or **ctrl =**||
+|zoom out|**cmd -**|**ctrl -**||
+|zoom to 100%|**cmd 0**|**ctrl 0**||
 
 ## Editing text
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
+|add bullet list|TODO|**ctrl shift 8**||
+|add numbered list|TODO|**ctrl shift 7**||
 |add link|**cmd K**|**ctrl K**|Doesn't work in Slack.|
 |add new line to a message without sending it|**shift enter**|**shift enter**||
 |delete next character|**fn backspace**|**delete**||
 |delete next word|**fn shift backspace** TODO|**ctrl delete**||
-|move cursor back or forwards one word|TODO|ctrl left/right||
+|move cursor back or forwards one word|TODO|**ctrl left/right**||
 |move cursor to start or end of line|TODO|**home/end**|Often the up or down key works too.|
 |move to start or end of text|TODO|**ctrl home/end**||
 |paste without formats|**cmd shift V**|**ctrl shift V**|Sometimes on a Mac you need to use cmd alt shift V.|
-|select previous/next word|TODO|ctrl shift left/right||
+|select previous/next word|TODO|**ctrl shift left/right**||
+|set heading level 1-6|TODO|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes does a euro (€) symbol instead.|
+|set normal text|TODO|**ctrl alt 0**|On Windows, **ctrl alt 4** sometimes does a euro (€) symbol instead.|
 
 ## Chrome
 

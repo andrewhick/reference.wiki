@@ -29,11 +29,14 @@ On this page, when keys are listed together, it means press them at the same tim
 |close (quit) app|**cmd Q**|**alt F4**||
 |copy|**cmd C**|**ctrl C**||
 |cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
-|move to next text field|**tab**|**tab**|To move to the previous field, use: **shift tab**|
+|move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your operating system or browser, you may need to activate this first.|
 |open a file|**cmd O**|**enter**||
 |paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text.|
 |redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z**|
 |rename a file|**enter**|**F2** or **fn F2**||
+|save|**cmd S**|**ctrl S**||
+|screenshot (full screen)|TODO|**print screen (prt sc)**||
+|screenshot (snip)|TODO|**windows shift S**||
 |select all|**cmd A**|**ctrl A**||
 |undo|**cmd Z**|**ctrl Z**||
 |zoom in|**cmd +** or **cmd =**|**ctrl +** or **ctrl =**||
@@ -58,18 +61,32 @@ On this page, when keys are listed together, it means press them at the same tim
 |set heading level 1-6|TODO|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes does a euro (€) symbol instead.|
 |set normal text|TODO|**ctrl alt 0**|On Windows, **ctrl alt 4** sometimes does a euro (€) symbol instead.|
 
-## Chrome
+## Browser
+
+|Action|Mac|Windows|Comments|
+|---|---|---|---|
+|activate a link, button, or submit a form|**enter**|**enter**||
+|activate a menu option|**space**|**space**||
+|close window/tab|**cmd W**|**ctrl W**||
+|dismiss content|**esc**|**esc**|does not work for all content|
+|go back or forwards|TODO|**alt left/right**||
+|full screen|TODO|**F11** or **fn F11**||
+|move between tabs and some other menus|**arrow keys**|**arrow keys**||
+|move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your browser, you may need to activate this first.|
+|new tab|**cmd T**|**ctrl T**||
+|refresh|**cmd R**|**ctrl R**||
+|use developer tools|TODO|**ctrl shift I**||
+
+### Chrome and Edge
+
+TO DO: check if any of these work in other browsers
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
 |bookmark the page|**cmd D**|**ctrl D**||
-|close window/tab|**cmd W**|**ctrl W**||
-|full screen|TODO|**F11** or **fn F11**||
-|go back or forwards|TODO|**alt left/right**||
 |move tab left/right|TODO|**ctrl shift page up/down**||
 |open link in new tab in the background|**cmd enter**|**ctrl enter**||
 |open link in new tab and switch to it|**cmd shift enter**|**ctrl shift enter**||
-|new tab|**cmd T**|**ctrl T**||
 |reopen tab|**cmd shift T**|**ctrl shift T**||
 |switch to previous or next tab|TODO|**ctrl page up/down**||
 |switch to tab 1-8|**cmd 1-8**|**ctrl 1-8**||

@@ -24,28 +24,28 @@ On this page, when keys are listed together, it means press them at the same tim
 
 ## General keyboard shortcuts
 
-|Action|Mac|Windows|Comments|
-|---|---|---|---|
-|close (quit) app|**cmd Q**|**alt F4**||
-|copy|**cmd C**|**ctrl C**||
-|cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
-|find|**cmd F**|**ctrl F**||
-|maximise window|**ctrl cmd F** or **fn F**|**alt space, X**|On a Mac, this moves the window to its own space.|
-|move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your operating system or browser, you may need to activate this first.|
-|open a file|**cmd O**|**enter**||
-|paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text.|
-|print|**cmd P**|**ctrl P**||
-|redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z** on a Mac.|
-|rename a file|**enter**|**F2** or **fn F2**||
-|save|**cmd S**|**ctrl S**||
-|screenshot (full screen)|**cmd ctrl shift 3**|**print screen (prt sc)**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
-|screenshot (snip)|**cmd ctrl shift 4**|**windows shift S**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
-|select all|**cmd A**|**ctrl A**||
-|show desktop|**fn F11**|**windows D**||
-|undo|**cmd Z**|**ctrl Z**||
-|zoom in|**cmd +** or **cmd =**|**ctrl +** or **ctrl =**||
-|zoom out|**cmd -**|**ctrl -**||
-|zoom to 100%|**cmd 0**|**ctrl 0**||
+|Action|Mac (symbols)|Mac (words)|Windows|Comments|
+|---|---|---|---|---|
+|close (quit) app|**⌘Q**|**cmd Q**|**alt F4**||
+|copy|**⌘C**|**cmd C**|**ctrl C**||
+|cut|**⌘X**|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
+|find|**⌘F**|**cmd F**|**ctrl F**||
+|maximise window|**^⌘F**|**ctrl cmd F** or **fn F**|**alt space, X**|On a Mac, this moves the window to its own space.|
+|move to next interactive element|**⇥**|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your operating system or browser, you may need to activate this first.|
+|open a file|**⌘O**|**cmd O**|**enter**||
+|paste|**⌘V**|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text.|
+|print|**⌘P**|**cmd P**|**ctrl P**||
+|redo|**⌘Y**|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z** on a Mac.|
+|rename a file|**↵**|**enter**|**F2** or **fn F2**||
+|save|**⌘S**|**cmd S**|**ctrl S**||
+|screenshot (full screen)|**^⇧⌘3**|**ctrl shift cmd 3**|**print screen (prt sc)**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
+|screenshot (snip)|**^⇧⌘3**|**ctrl shift cmd 4**|**windows shift S**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
+|select all|**⌘A**|**cmd A**|**ctrl A**||
+|show desktop|**🌐︎F11**|**fn F11**|**windows D**||
+|undo|**⌘Z**|**cmd Z**|**ctrl Z**||
+|zoom in|**⌘+** or **⌘=**|**cmd +** or **cmd =**|**ctrl +** or **ctrl =**||
+|zoom out|**⌘-**|**cmd -**|**ctrl -**||
+|zoom to 100%|**⌘0**|**cmd 0**|**ctrl 0**||
 
 ## Editing text
 

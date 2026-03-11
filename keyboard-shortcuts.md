@@ -39,9 +39,9 @@ On this page, when keys are listed together, it means press them at the same tim
 |rename a file|**↵**|**enter**|**F2** or **fn F2**||
 |save|**⌘S**|**cmd S**|**ctrl S**||
 |screenshot (full screen)|**^⇧⌘3**|**ctrl shift cmd 3**|**print screen (prt sc)**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
-|screenshot (snip)|**^⇧⌘3**|**ctrl shift cmd 4**|**windows shift S**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
+|screenshot (snip)|**^⇧⌘4**|**ctrl shift cmd 4**|**windows shift S**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
 |select all|**⌘A**|**cmd A**|**ctrl A**||
-|show desktop|**🌐︎F11**|**fn F11**|**windows D**||
+|show desktop|**🌐︎ F11**|**fn F11**|**windows D**||
 |undo|**⌘Z**|**cmd Z**|**ctrl Z**||
 |zoom in|**⌘+** or **⌘=**|**cmd +** or **cmd =**|**ctrl +** or **ctrl =**||
 |zoom out|**⌘-**|**cmd -**|**ctrl -**||

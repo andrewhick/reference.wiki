@@ -6,11 +6,11 @@ Modifier keys are extra keys that you have to press to make a shortcut work. Som
 
 On a Mac, the most common modifier keys are:
 
-* Command, also written cmd or ⌘ - this often performs the same role as Control does on Windows machines
+* Command, also written cmd, ⌘ (or  on old Macs) - this often performs the same role as Control does on Windows machines
 * Control, also written ctrl or ^
-* Option, also written alt, opt or ⌥
+* Option, also written opt, alt or ⌥
 * Shift, also written ⇧
-* Function, also written fn
+* Function, also written fn, globe or 🌐︎
 
 On Windows, the most common modifier keys are:
 

@@ -49,24 +49,24 @@ On this page, when keys are listed together, it means press them at the same tim
 
 ## Editing text
 
-|Action|Mac|Windows|Comments|
-|---|---|---|---|
-|add bullet list|**cmd shift 8**|**ctrl shift 8**|Does not work in Word.|
-|add numbered list|**cmd shift 7**|**ctrl shift 7**|Does not work in Word.|
-|add link|**cmd K**|**ctrl K**|Does not work in Slack. Use **cmd/ctrl V** instead.|
-|add a new line to a message without sending it|**shift enter**|**shift enter**||
-|comment|**cmd option M**|**ctrl alt M**||
-|delete previous character|**backspace**|**backspace**||
-|delete previous word|**option backspace**|**ctrl backspace**||
-|delete next character|**fn backspace**|**delete**||
-|delete next word|**fn option backspace**|**ctrl delete**||
-|move back or forwards one word|**option left/right**|**ctrl left/right**||
-|move to start or end of line|**cmd left/right**|**home/end**|Often the up or down key works too.|
-|move to start or end of text|**cmd up/down**|**ctrl home/end**||
-|paste without formats|**cmd shift V**|**ctrl shift V**|In Mac Notes you need to use cmd option shift V.|
-|select previous/next word|**option shift left/right**|**ctrl shift left/right**||
-|set heading level 1-6|**cmd option 1-6**|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes adds a euro € symbol.|
-|set normal text|**cmd option 0**|**ctrl alt 0**||
+|Action|Mac (symbols) TODO|Mac(words)|Windows|Comments|
+|---|---|---|---|---|
+|add bullet list|**⇧⌘8**|**shift cmd 8**|**ctrl shift 8**|Does not work in Word.|
+|add numbered list|**⇧⌘7**|**shift cmd 7**|**ctrl shift 7**|Does not work in Word.|
+|add link|**⌘K**|**cmd K**|**ctrl K**|Does not work in Slack. Use **cmd/ctrl V** instead.|
+|add a new line to a message without sending it|**⇧↵**|**shift enter**|**shift enter**||
+|comment|**⌥⌘M**|**option cmd M**|**ctrl alt M**||
+|delete previous character|**⌫**|**backspace**|**backspace**||
+|delete previous word|**⌥⌫**|**option backspace**|**ctrl backspace**||
+|delete next character|**🌐︎⌫**|**fn backspace**|**delete**||
+|delete next word|**🌐︎⌥⌫**|**fn option backspace**|**ctrl delete**||
+|move back or forwards one word|**⌥←/→**|**option left/right**|**ctrl left/right**||
+|move to start or end of line|**⌘←/→**|**cmd left/right**|**home/end**|Often the up or down keys work too.|
+|move to start or end of text|**⌘↑/↓**|**cmd up/down**|**ctrl home/end**||
+|paste without formats|**⇧⌘V**|**shift cmd V**|**ctrl shift V**|In Mac Notes you need to use **shift option cmd V**.|
+|select previous/next word|**⇧⌥←/→**|**shift option left/right**|**ctrl shift left/right**||
+|set heading level 1-6|**⌥⌘1-6**|**cmd option 1-6**|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes adds a euro € symbol.|
+|set normal text|**⌥⌘0**|**cmd option 0**|**ctrl alt 0**||
 
 ## Browser
 

@@ -1,4 +1,4 @@
-I use keyboard shortcuts a lot to speed up my work and here are the most useful ones I use.
+I find keyboard shortcuts really useful to work more quickly. Here are the ones I use the most.
 
 ## Modifier keys
 
@@ -8,7 +8,7 @@ On a Mac, the most common modifier keys are:
 
 * Command, also written cmd or ⌘ - this often performs the same role as Control does on Windows machines
 * Control, also written ctrl or ^
-* Alt, also written option, opt or ⌥
+* Option, also written alt, opt or ⌥
 * Shift, also written ⇧
 * Function, also written fn
 
@@ -29,15 +29,19 @@ On this page, when keys are listed together, it means press them at the same tim
 |close (quit) app|**cmd Q**|**alt F4**||
 |copy|**cmd C**|**ctrl C**||
 |cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
+|find|**cmd F**|**ctrl F**||
+|maximise window|**ctrl cmd F**|TODO|On Mac, this moves the window to its own space.|
 |move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your operating system or browser, you may need to activate this first.|
 |open a file|**cmd O**|**enter**||
 |paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text.|
+|print|**cmd P**|**ctrl P**||
 |redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z**|
 |rename a file|**enter**|**F2** or **fn F2**||
 |save|**cmd S**|**ctrl S**||
-|screenshot (full screen)|TODO|**print screen (prt sc)**||
-|screenshot (snip)|TODO|**windows shift S**||
+|screenshot (full screen)|**cmd ctrl shift 3**|**print screen (prt sc)**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
+|screenshot (snip)|**cmd ctrl shift 4**|**windows shift S**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
 |select all|**cmd A**|**ctrl A**||
+|show desktop|**fn F11**|**windows D**||
 |undo|**cmd Z**|**ctrl Z**||
 |zoom in|**cmd +** or **cmd =**|**ctrl +** or **ctrl =**||
 |zoom out|**cmd -**|**ctrl -**||
@@ -47,55 +51,53 @@ On this page, when keys are listed together, it means press them at the same tim
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|add bullet list|TODO|**ctrl shift 8**||
-|add numbered list|TODO|**ctrl shift 7**||
+|add bullet list|**cmd shift 8**|**ctrl shift 8**||
+|add numbered list|**cmd shift 7**|**ctrl shift 7**||
 |add link|**cmd K**|**ctrl K**|Doesn't work in Slack.|
-|add new line to a message without sending it|**shift enter**|**shift enter**||
+|add a new line to a message without sending it|**shift enter**|**shift enter**||
+|comment|**cmd option M**||TODO check Word|
+|delete previous character|**backspace**|**backspace**||
+|delete previous word|**option backspace**|TODO||
 |delete next character|**fn backspace**|**delete**||
-|delete next word|**fn shift backspace** TODO|**ctrl delete**||
-|move cursor back or forwards one word|TODO|**ctrl left/right**||
-|move cursor to start or end of line|TODO|**home/end**|Often the up or down key works too.|
-|move to start or end of text|TODO|**ctrl home/end**||
-|paste without formats|**cmd shift V**|**ctrl shift V**|Sometimes on a Mac you need to use cmd alt shift V.|
-|select previous/next word|TODO|**ctrl shift left/right**||
-|set heading level 1-6|TODO|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes does a euro (€) symbol instead.|
-|set normal text|TODO|**ctrl alt 0**|On Windows, **ctrl alt 4** sometimes does a euro (€) symbol instead.|
+|delete next word|**fn option backspace**|**ctrl delete**||
+|move back or forwards one word|**option left/right**|**ctrl left/right**||
+|move to start or end of line|**cmd left/right**|**home/end**|Often the up or down key works too.|
+|move to start or end of text|**cmd up/down**|**ctrl home/end**||
+|paste without formats|**cmd shift V**|**ctrl shift V**|In Mac Notes you need to use cmd option shift V.|
+|select previous/next word|**option shift left/right**|**ctrl shift left/right**||
+|set heading level 1-6|**cmd option 1-6**|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes adds a euro € symbol.|
+|set normal text|**cmd option 0**|**ctrl alt 0**||
 
 ## Browser
+
+TODO: check these in Firefox and Edge
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
 |activate a link, button, or submit a form|**enter**|**enter**||
 |activate a menu option|**space**|**space**||
+|bookmark the page|**cmd D**|**ctrl D**||
 |close window/tab|**cmd W**|**ctrl W**||
 |dismiss content|**esc**|**esc**|does not work for all content|
-|go back or forwards|TODO|**alt left/right**||
-|full screen|TODO|**F11** or **fn F11**||
+|full screen|**cmd shift F**|**F11** or **fn F11**|In Safari, this is **fn F**.|
+|go back or forwards|**cmd left/right**|**alt left/right**||
 |move between tabs and some other menus|**arrow keys**|**arrow keys**||
 |move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your browser, you may need to activate this first.|
 |new tab|**cmd T**|**ctrl T**||
 |refresh|**cmd R**|**ctrl R**||
-|use developer tools|TODO|**ctrl shift I**||
-
-### Chrome and Edge
-
-TO DO: check if any of these work in other browsers
-
-|Action|Mac|Windows|Comments|
-|---|---|---|---|
-|bookmark the page|**cmd D**|**ctrl D**||
-|move tab left/right|TODO|**ctrl shift page up/down**||
-|open link in new tab in the background|**cmd enter**|**ctrl enter**||
-|open link in new tab and switch to it|**cmd shift enter**|**ctrl shift enter**||
 |reopen tab|**cmd shift T**|**ctrl shift T**||
-|switch to previous or next tab|TODO|**ctrl page up/down**||
+|switch to previous or next tab|**cmd option left/right**|**ctrl page up/down**||
 |switch to tab 1-8|**cmd 1-8**|**ctrl 1-8**||
 |switch to final tab|**cmd 9**|**ctrl 9**||
+|use developer tools|**cmd option I**|**ctrl shift I**||
 
 ## Spreadsheets
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|add new line in a cell|TODO|**alt enter**||
-|copy cell downwards|**cmd D**|**ctrl D**||
-|copy cell to the right|**cmd R**|**ctrl R**||
+|add new line in a cell|**option enter** or **cmd enter**|**alt enter**||
+|add today's date|**cmd ;**|**ctrl ;**||
+|fill downwards|**cmd D**|**ctrl D**||
+|fill range|**cmd Enter**|**ctrl Enter**||
+|fill right|**cmd R**|**ctrl R**||
+|show shortcuts|**cmd /**|TODO|in Google Sheets|

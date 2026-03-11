@@ -30,12 +30,12 @@ On this page, when keys are listed together, it means press them at the same tim
 |copy|**cmd C**|**ctrl C**||
 |cut|**cmd X**|**ctrl X**|To cut and paste in Mac Finder, use: **cmd X, cmd opt V**|
 |find|**cmd F**|**ctrl F**||
-|maximise window|**ctrl cmd F**|TODO|On Mac, this moves the window to its own space.|
+|maximise window|**ctrl cmd F** or **fn F**|**alt space, X**|On a Mac, this moves the window to its own space.|
 |move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your operating system or browser, you may need to activate this first.|
 |open a file|**cmd O**|**enter**||
 |paste|**cmd V**|**ctrl V**|Increasingly, if you have a link in your clipboard and select text, some apps like Slack automatically add the link onto the text.|
 |print|**cmd P**|**ctrl P**||
-|redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z**|
+|redo|**cmd Y**|**ctrl Y**|Sometimes it's **cmd shift Z** on a Mac.|
 |rename a file|**enter**|**F2** or **fn F2**||
 |save|**cmd S**|**ctrl S**||
 |screenshot (full screen)|**cmd ctrl shift 3**|**print screen (prt sc)**|This copies a screenshot to the clipboard. On a Mac, to save it as a file, remove the **ctrl**.|
@@ -51,13 +51,13 @@ On this page, when keys are listed together, it means press them at the same tim
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
-|add bullet list|**cmd shift 8**|**ctrl shift 8**||
-|add numbered list|**cmd shift 7**|**ctrl shift 7**||
-|add link|**cmd K**|**ctrl K**|Doesn't work in Slack.|
+|add bullet list|**cmd shift 8**|**ctrl shift 8**|Does not work in Word.|
+|add numbered list|**cmd shift 7**|**ctrl shift 7**|Does not work in Word.|
+|add link|**cmd K**|**ctrl K**|Does not work in Slack. Use **cmd/ctrl V** instead.|
 |add a new line to a message without sending it|**shift enter**|**shift enter**||
-|comment|**cmd option M**||TODO check Word|
+|comment|**cmd option M**|**ctrl alt M**||
 |delete previous character|**backspace**|**backspace**||
-|delete previous word|**option backspace**|TODO||
+|delete previous word|**option backspace**|**ctrl backspace**||
 |delete next character|**fn backspace**|**delete**||
 |delete next word|**fn option backspace**|**ctrl delete**||
 |move back or forwards one word|**option left/right**|**ctrl left/right**||
@@ -70,26 +70,27 @@ On this page, when keys are listed together, it means press them at the same tim
 
 ## Browser
 
-TODO: check these in Firefox and Edge
+The following work in Chrome, Edge, Firefox and Safari unless stated.
 
 |Action|Mac|Windows|Comments|
 |---|---|---|---|
 |activate a link, button, or submit a form|**enter**|**enter**||
 |activate a menu option|**space**|**space**||
 |bookmark the page|**cmd D**|**ctrl D**||
-|close window/tab|**cmd W**|**ctrl W**||
-|dismiss content|**esc**|**esc**|does not work for all content|
-|full screen|**cmd shift F**|**F11** or **fn F11**|In Safari, this is **fn F**.|
+|close tab|**cmd W**|**ctrl W**||
+|dismiss content|**esc**|**esc**|Does not work for all content.|
+|full screen (hide the browser controls)|**cmd shift F**|**F11** or **fn F11**|Does not work in Safari. On a Mac, this only works if the window is already maximised.|
 |go back or forwards|**cmd left/right**|**alt left/right**||
-|move between tabs and some other menus|**arrow keys**|**arrow keys**||
+|go to location bar (URL)|**cmd L**|**ctrl L**||
+|move within menus|**arrow keys**|**arrow keys**||
 |move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your browser, you may need to activate this first.|
 |new tab|**cmd T**|**ctrl T**||
+|open or close developer tools|**cmd option I**|**ctrl shift I**||
 |refresh|**cmd R**|**ctrl R**||
 |reopen tab|**cmd shift T**|**ctrl shift T**||
 |switch to previous or next tab|**cmd option left/right**|**ctrl page up/down**||
 |switch to tab 1-8|**cmd 1-8**|**ctrl 1-8**||
 |switch to final tab|**cmd 9**|**ctrl 9**||
-|use developer tools|**cmd option I**|**ctrl shift I**||
 
 ## Spreadsheets
 
@@ -100,4 +101,4 @@ TODO: check these in Firefox and Edge
 |fill downwards|**cmd D**|**ctrl D**||
 |fill range|**cmd Enter**|**ctrl Enter**||
 |fill right|**cmd R**|**ctrl R**||
-|show shortcuts|**cmd /**|TODO|in Google Sheets|
+|show shortcuts|**cmd /**|**ctrl /**|in Google Sheets|

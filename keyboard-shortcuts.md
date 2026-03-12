@@ -61,10 +61,12 @@ On this page, when keys are listed together, it means press them at the same tim
 |delete next character|**🌐︎⌫**|**fn backspace**|**delete**||
 |delete next word|**🌐︎⌥⌫**|**fn option backspace**|**ctrl delete**||
 |move back or forwards one word|**⌥←/→**|**option left/right**|**ctrl left/right**||
-|move to start or end of line|**⌘←/→**|**cmd left/right**|**home/end**|Often the up or down keys work too.|
+|move to start or end of line|**⌘←/→**|**cmd left/right**|**home/end**|The up/down keys may also work on the first/last line of text.|
 |move to start or end of text|**⌘↑/↓**|**cmd up/down**|**ctrl home/end**||
 |paste without formats|**⇧⌘V**|**shift cmd V**|**ctrl shift V**|In Mac Notes you need to use **shift option cmd V**.|
 |select previous/next word|**⇧⌥←/→**|**shift option left/right**|**ctrl shift left/right**||
+|select to start/end of line|**⇧⌘←/→**|**shift cmd left/right**|**shift home/end**||
+|select to start/end of text|**⇧⌘↑/↓**|**shift cmd up/down**|**ctrl shift home/end**||
 |set heading level 1-6|**⌥⌘1-6**|**option cmd 1-6**|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes adds a euro € symbol.|
 |set normal text|**⌥⌘0**|**option cmd 0**|**ctrl alt 0**||
 

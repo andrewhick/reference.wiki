@@ -49,7 +49,7 @@ On this page, when keys are listed together, it means press them at the same tim
 
 ## Editing text
 
-|Action|Mac (symbols) TODO|Mac(words)|Windows|Comments|
+|Action|Mac (symbols)|Mac(words)|Windows|Comments|
 |---|---|---|---|---|
 |add bullet list|**⇧⌘8**|**shift cmd 8**|**ctrl shift 8**|Does not work in Word.|
 |add numbered list|**⇧⌘7**|**shift cmd 7**|**ctrl shift 7**|Does not work in Word.|
@@ -65,40 +65,40 @@ On this page, when keys are listed together, it means press them at the same tim
 |move to start or end of text|**⌘↑/↓**|**cmd up/down**|**ctrl home/end**||
 |paste without formats|**⇧⌘V**|**shift cmd V**|**ctrl shift V**|In Mac Notes you need to use **shift option cmd V**.|
 |select previous/next word|**⇧⌥←/→**|**shift option left/right**|**ctrl shift left/right**||
-|set heading level 1-6|**⌥⌘1-6**|**cmd option 1-6**|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes adds a euro € symbol.|
-|set normal text|**⌥⌘0**|**cmd option 0**|**ctrl alt 0**||
+|set heading level 1-6|**⌥⌘1-6**|**option cmd 1-6**|**ctrl alt 1-6**|On Windows, **ctrl alt 4** sometimes adds a euro € symbol.|
+|set normal text|**⌥⌘0**|**option cmd 0**|**ctrl alt 0**||
 
 ## Browser
 
 The following work in Chrome, Edge, Firefox and Safari unless stated.
 
-|Action|Mac|Windows|Comments|
-|---|---|---|---|
-|activate a link, button, or submit a form|**enter**|**enter**||
-|activate a menu option|**space**|**space**||
-|bookmark the page|**cmd D**|**ctrl D**||
-|close tab|**cmd W**|**ctrl W**||
-|dismiss content|**esc**|**esc**|Does not work for all content.|
-|full screen (hide the browser controls)|**cmd shift F**|**F11** or **fn F11**|Does not work in Safari. On a Mac, this only works if the window is already maximised.|
-|go back or forwards|**cmd left/right**|**alt left/right**||
-|go to location bar (URL)|**cmd L**|**ctrl L**||
-|move within menus|**arrow keys**|**arrow keys**||
-|move to next interactive element|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your browser, you may need to activate this first.|
-|new tab|**cmd T**|**ctrl T**||
-|open or close developer tools|**cmd option I**|**ctrl shift I**||
-|refresh|**cmd R**|**ctrl R**||
-|reopen tab|**cmd shift T**|**ctrl shift T**||
-|switch to previous or next tab|**cmd option left/right**|**ctrl page up/down**||
-|switch to tab 1-8|**cmd 1-8**|**ctrl 1-8**||
-|switch to final tab|**cmd 9**|**ctrl 9**||
+|Action|Mac (symbols)|Mac (words)|Windows|Comments|
+|---|---|---|---|---|
+|activate a link, button, or submit a form|**↵**|**enter**|**enter**||
+|activate a menu option|**⎵**|**space**|**space**||
+|bookmark the page|**⌘D**|**cmd D**|**ctrl D**||
+|close tab|**⌘W**|**cmd W**|**ctrl W**||
+|dismiss content|**⎋**|**esc**|**esc**|Does not work for all content.|
+|full screen (hide the browser controls)|**⇧⌘F**|**shift cmd F**|**F11** or **fn F11**|Does not work in Safari. On a Mac, this only works if the window is already maximised.|
+|go back or forwards|**⌘←/→**|**cmd left/right**|**alt left/right**||
+|go to location bar (URL)|**⌘L**|**cmd L**|**ctrl L**||
+|move within menus|**↑/↓/←/→**|**arrow keys**|**arrow keys**||
+|move to next interactive element|**⇥**|**tab**|**tab**|To move to the previous element, use: **shift tab**. Depending on your browser, you may need to activate this first.|
+|new tab|**⌘T**|**cmd T**|**ctrl T**||
+|open or close developer tools|**⌥⌘I**|**option cmd I**|**ctrl shift I**||
+|refresh|**⌘R**|**cmd R**|**ctrl R**||
+|reopen tab|**⇧⌘T**|**shift cmd T**|**ctrl shift T**||
+|switch to previous or next tab|**⌥⌘←/→**|**option cmd left/right**|**ctrl page-up/down**||
+|switch to tab 1-8|**⌘1-8**|**cmd 1-8**|**ctrl 1-8**||
+|switch to final tab|**⌘9**|**cmd 9**|**ctrl 9**||
 
 ## Spreadsheets
 
-|Action|Mac|Windows|Comments|
-|---|---|---|---|
-|add new line in a cell|**option enter** or **cmd enter**|**alt enter**||
-|add today's date|**cmd ;**|**ctrl ;**||
-|fill downwards|**cmd D**|**ctrl D**||
-|fill range|**cmd Enter**|**ctrl Enter**||
-|fill right|**cmd R**|**ctrl R**||
-|show shortcuts|**cmd /**|**ctrl /**|in Google Sheets|
+|Action|Mac (symbols)|Mac (words)|Windows|Comments|
+|---|---|---|---|---|
+|add new line in a cell|**⌥↵ or ⌘↵**|**option enter** or **cmd enter**|**alt enter**||
+|add today's date|**⌘;**|**cmd ;**|**ctrl ;**||
+|fill downwards|**⌘D**|**cmd D**|**ctrl D**||
+|fill range|**⌘↵**|**cmd Enter**|**ctrl Enter**||
+|fill right|**⌘R**|**cmd R**|**ctrl R**||
+|show shortcuts|**⌘/**|**cmd /**|**ctrl /**|in Google Sheets|

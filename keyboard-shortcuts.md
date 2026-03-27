@@ -60,6 +60,7 @@ On this page, when keys are listed together, it means press them at the same tim
 |delete previous word|**⌥⌫**|**option backspace**|**ctrl backspace**||
 |delete next character|**🌐︎⌫**|**fn backspace**|**delete**||
 |delete next word|**🌐︎⌥⌫**|**fn option backspace**|**ctrl delete**||
+|indent text less or more|**⌘[/]** or **(⇧) ⇥**|**cmd [/]** or **(shift) tab**|**ctrl [/]** or **(shift) tab**||
 |move back or forwards one word|**⌥←/→**|**option left/right**|**ctrl left/right**||
 |move to start or end of line|**⌘←/→**|**cmd left/right**|**home/end**|The up/down keys may also work on the first/last line of text.|
 |move to start or end of text|**⌘↑/↓**|**cmd up/down**|**ctrl home/end**||

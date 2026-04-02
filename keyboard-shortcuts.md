@@ -55,7 +55,7 @@ On this page, when keys are listed together, it means press them at the same tim
 |add numbered list|**⇧⌘7**|**shift cmd 7**|**ctrl shift 7**|Does not work in Word.|
 |add link|**⌘K**|**cmd K**|**ctrl K**|Does not work in Slack. Use **cmd/ctrl V** instead.|
 |add a new line to a message without sending it|**⇧↵**|**shift enter**|**shift enter**||
-|comment|**⌥⌘M**|**option cmd M**|**ctrl alt M**||
+|comment|**⌥⌘M**|**option cmd M**|**ctrl alt M**|also works in Sheets|
 |delete previous character|**⌫**|**backspace**|**backspace**||
 |delete previous word|**⌥⌫**|**option backspace**|**ctrl backspace**||
 |delete next character|**🌐︎⌫**|**fn backspace**|**delete**||
@@ -101,7 +101,9 @@ The following work in Chrome, Edge, Firefox and Safari unless stated.
 |---|---|---|---|---|
 |add new line in a cell|**⌥↵ or ⌘↵**|**option enter** or **cmd enter**|**alt enter**||
 |add today's date|**⌘;**|**cmd ;**|**ctrl ;**||
+|edit cell (Excel)|TODO|TODO|fn F2||
+|edit cell (Sheets)|**↵**|enter|enter||
 |fill downwards|**⌘D**|**cmd D**|**ctrl D**||
-|fill range|**⌘↵**|**cmd Enter**|**ctrl Enter**||
+|fill range|**⌘↵**|**cmd enter**|**ctrl enter**||
 |fill right|**⌘R**|**cmd R**|**ctrl R**||
 |show shortcuts|**⌘/**|**cmd /**|**ctrl /**|in Google Sheets|

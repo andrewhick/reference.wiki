@@ -1,5 +1,13 @@
 This guide shows how I set up and customise a new Mac for coding, as well as some Windows equivalents.
 
+## My own Mac preferences
+
+Display and Dock:
+
+* Move the dock to the left hand side and hide it automatically
+* Under Settings > Display and Dock, turn off "Automatically rearrange Spaces based on most recent use"
+* [Activate keyboard navigation on MacOS](https://www.a11y-collective.com/blog/how-to-activate-keyboard-navigation-on-macos/)
+
 ## Initial installs
 
 Start installing Visual Studio Code.

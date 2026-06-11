@@ -6,7 +6,11 @@ Display and Dock:
 
 * Move the dock to the left hand side and hide it automatically
 * Under Settings > Display and Dock, turn off "Automatically rearrange Spaces based on most recent use"
+
+Controls:
+
 * [Activate keyboard navigation on MacOS](https://www.a11y-collective.com/blog/how-to-activate-keyboard-navigation-on-macos/)
+* Settings > Trackpad: Increase trackpad speed and select "tap to click"
 
 ## Initial installs
 

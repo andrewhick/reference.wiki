@@ -4,14 +4,25 @@ This guide shows how I set up and customise a new Mac for coding, as well as som
 
 Display and Dock:
 
+Under Settings > Desktop and Dock:
+
 * Move the dock to the left hand side and hide it automatically
-* Under Settings > Display and Dock, turn off "Automatically rearrange Spaces based on most recent use"
+* Turn off "Automatically rearrange Spaces based on most recent use"
+* Turn off "Click wallpaper to show desktop"
 
 Controls:
 
 * [Activate keyboard navigation on MacOS](https://www.a11y-collective.com/blog/how-to-activate-keyboard-navigation-on-macos/)
 * Turn off predictive typing: Settings > Keyboard > Input Sources > Edit
 * Increase trackpad speed and select "tap to click": Settings > Trackpad
+
+Chrome/Edge:
+
+* Turn off "Show warning before quitting with ⌘Q"
+* Turn on notifications for email / chat / calendars:
+    * within Gmail / Outlook
+    * within the browser settings
+    * for the browser within the operating system settings
 
 ## Initial installs
 

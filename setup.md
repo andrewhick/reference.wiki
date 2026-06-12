@@ -10,7 +10,8 @@ Display and Dock:
 Controls:
 
 * [Activate keyboard navigation on MacOS](https://www.a11y-collective.com/blog/how-to-activate-keyboard-navigation-on-macos/)
-* Settings > Trackpad: Increase trackpad speed and select "tap to click"
+* Turn off predictive typing: Settings > Keyboard > Input Sources > Edit
+* Increase trackpad speed and select "tap to click": Settings > Trackpad
 
 ## Initial installs
 

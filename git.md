@@ -105,12 +105,7 @@ To clone (copy) the repository to your computer and enable you to work on it:
 
 You should now be ready to start work on a repository.
 
-## Some principles
-
-* But - do NOT publish usernames, user data, keys and passwords on GitHub.
-* Everyone makes mistakes, so always get a colleague to review your pull requests.
-
-## Updating your code through GitHub
+## Write your code
 
 Before you start, it's vital that you never publish user data, keys and passwords on GitHub. GitHub is very good at remembering all versions of code, so even if you correct a mistake later, login details could still exist in old versions of your code that are published online.
 
@@ -149,13 +144,13 @@ git branch --set-upstream-to=origin/add-accessibility-page
 
 The `git pull` in the middle is useful because it prompts you to do the "set upstream" step afterwards.
 
-### Write your code
+### Actually write your code
 
 Write your code, saving regularly to your local machine - it's a good idea to have autosave turned on in your code editor.
 
 Try to write code in logical units, so for example if you're working on fixing headings on a page, then just fix the headings in that commit and try to avoid fixing other errors that you spot at the same time - they should be in a separate commit. Your commit can be as small as a typo correction, or a whole new module of code.
 
-Work from the principle that each time you commit code, your code will still be "complete" or "shippable", even if not all the features are there yet - try to avoid leaving "TO DO" markers everywhere.
+Work from the principle that each time you commit code, your code will still be "complete" or "shippable", even if not all the features are there yet - try to avoid leaving "TO DO" or "work in progress" markers everywhere.
 
 At regular intervals, it's useful to check the status of what's going to be committed. `git status` is always useful if you're lost.
 
@@ -191,7 +186,7 @@ If the commit was successful then you can push it to GitHub to allow other peopl
 git push -u origin add-accessibility-page
 ```
 
-W abbreviations:
+Some abbreviations:
 
 * `.` means "add any changed files"
 * `-A` means "add all files"

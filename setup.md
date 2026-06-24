@@ -41,7 +41,7 @@ In general, with Terminal, if you've installed or reconfigured something, you'll
 
 Then install more tools. Each one might take some time:
 
-* Command Line Developer Tools - essential for computery things. One way to do this is `git --version` (which prompts you to install the tool) or `xcode-select --install`
+* XCode Command Line Developer Tools - essential for computery things. One way to do this is `git --version` (which prompts you to install the tool) or `xcode-select --install`
 * [Homebrew](https://brew.sh/) - to help you install other things
 * Git: `brew install git`
 

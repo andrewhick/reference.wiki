@@ -82,8 +82,8 @@ Once you have a personal access token, you will be prompted for it when you firs
 
 Alternative Git setup guides:
 
-[Atlassian's guide on installing Git](https://www.atlassian.com/git/tutorials/install-git)
-[Alan Cruikshanks' guide on setting up Git](https://github.com/Cruikshanks/mac-setup/blob/main/git.md)
+* [Atlassian's guide on installing Git](https://www.atlassian.com/git/tutorials/install-git)
+* [Alan Cruikshanks' guide on setting up Git](https://github.com/Cruikshanks/mac-setup/blob/main/git.md)
 
 ## Getting started with Git processes
 
@@ -100,7 +100,7 @@ To start contributing to a project, you will need to identify which repository y
 To clone (copy) the repository to your computer and enable you to work on it:
 
 * Navigate to your projects folder using `cd ~/projects`
-* Clone the latest code from the repository you're working with. You can get the URL from the Code menu on the front page of your repository. For example, `git clone https://github.com/andrewhick/reference.git`
+* Clone the latest code from the repository you're working with. You can get the URL from the Code menu on the front page of your repository on GitHub.com. For example, `git clone https://github.com/andrewhick/reference.git`
 * Navigate to the repository folder: `cd reference`
 
 You should now be ready to start work on a repository.
@@ -109,7 +109,7 @@ You should now be ready to start work on a repository.
 
 Before you start, it's vital that you never publish user data, keys and passwords on GitHub. GitHub is very good at remembering all versions of code, so even if you correct a mistake later, login details could still exist in old versions of your code that are published online.
 
-These are the most common steps for updating a test repository, using the command prompt. The examples assume that you're working on a branch called `add-accessibility-page` in the `qa-test` repository, which is in your local `projects` folder.
+These are the most common steps for updating a test repository, using the command prompt. The examples assume that you're working on a branch called `add-accessibility-page` in the `reference` repository, which is in your local `projects` folder.
 
 ### Make sure you have the latest code
 
@@ -169,9 +169,9 @@ This tells you which files have been changed and which can be added to the commi
 Then add the files using any of the following methods:
 
 ```bash
-git add . // adds all new or changed files for the commit
-git add new-page.html // only adds new-page.html to the commit
-git add foldername // only adds everything in the foldername folder
+git add . # adds all new or changed files for the commit
+git add new-page.html # only adds new-page.html to the commit
+git add foldername # only adds everything in the foldername folder
 ```
 
 Now you are ready to commit the code on your computer. Use `git status` again to check what will be in your next commit. Then do the commit and add a message with `-m`:

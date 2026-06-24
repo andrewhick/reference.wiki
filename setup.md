@@ -41,25 +41,12 @@ In general, with Terminal, if you've installed or reconfigured something, you'll
 
 Then install more tools. Each one might take some time:
 
-* XCode Command Line Developer Tools - essential for computery things. One way to do this is `git --version` (which prompts you to install the tool) or `xcode-select --install`
+* XCode Command Line Developer Tools - essential for computery things. One way to do this is `git --version` (which prompts you to install the tool) or `xcode-select --install`. This may take some time to download and install.
 * [Homebrew](https://brew.sh/) - to help you install other things
-* Git: `brew install git`
 
 ## Set up Git
 
-[Read Alan Cruikshanks' Git setup guide](https://github.com/Cruikshanks/mac-setup/blob/main/git.md) and:
-
-* set user name
-* set email address as the no-reply one
-
-Create or clone the repo you're going to work with. For example, go to `projects` and `git clone https://github.com/andrewhick/reference.git`
-
-On first push you'll need to [set up authentication using a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens):
-
-* set up your personal access token
-* cache your personal access token in your keychain
-
-[More information about working with Git](git)
+Follow the Git setup instructions on the [git](git) page.
 
 ## If you're working with Ruby
 

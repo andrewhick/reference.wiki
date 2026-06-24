@@ -1,6 +1,6 @@
 This page covers how I use Git and [GitHub](https://github.com) to edit and collaborate on code. It might not be best practice, it's just what works best for me so far.
 
-Git is a tool used to store open-source code (such as test suites) and allow people to collaborate on it.
+Git is a tool used to store open-source code (such as test suites) and allow people to collaborate on it. We often use GitHub in government because of [point 12 of the service standard: Make new source code open](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open) - it makes things better because it avoids duplication and anyone can suggest improvements.
 
 Broadly what it helps you do is to:
 
@@ -16,6 +16,8 @@ Some terminology:
 * **Git** is the core version control system that you access through your command prompt.
 * **GitHub** is the website which shows everyone's code, and manages pull requests.
 * **GitHub Desktop** is the (optional) desktop app that makes it easier to work with your project without using the command prompt.
+
+This guide assumes that you are using a Command Line Interface (CLI) version of Git to manage code. You can also use a more visual app such as [GitHub Desktop](https://desktop.github.com/).
 
 ## Mac setup
 
@@ -37,6 +39,8 @@ mkdir projects
 cd projects
 ```
 
+The tilde symbol (`~`) represents the home directory on your computer. To find out where you are, you can use `pwd` (print working directory). And to list what is in the current directory, you can use `ls` (list).
+
 ## GitHub account
 
 Sign up for a GitHub account on [GitHub.com](https://github.com/). It's sensible to start with a personal email address, so that you can continue to use your GitHub account if you move to a different organisation.
@@ -53,60 +57,62 @@ GitHub therefore provides you with a "no reply" email address which replaces you
 
 ## Git setup
 
-Once XCode Command Line Tools and Homebrew are installed, you can install Git using:
+Once XCode Command Line Tools and Homebrew are installed, you can install Git in Terminal using:
 
 ```zsh
 brew install git
 ```
-Once Git is installed, set up your username and password:
+
+Once installed, you can check that it was successful using `git --version`.
+
+### Set up your account on your machine
+
+Then set up your GitHub username on your computer, using the hidden email address that you got in the previous step:
 
 ```zsh
 git config --global user.name "Brian Butterfield"
 git config --global user.email "12345678+brianbutterfield@users.noreply.github.com"
 ```
 
-## To do - rewrite from here
+You will then need to set up a personal access token to enable you to keep pushing to GitHub without having to enter your password every time. It is very important to look after this and avoid sharing it.
 
-*** 
+Follow [GitHub's instructions on setting up a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) - stop once the token is created.
 
+Once you have a personal access token, you will be prompted for it when you first push code to GitHub. When you do this, you will be prompted for a password and you can paste your access token there instead of using the password you set up when you created your account.
 
-* Open Terminal
-
-** TO DO - write up the important steps here.
+Alternative Git setup guides:
 
 [Atlassian's guide on installing Git](https://www.atlassian.com/git/tutorials/install-git)
 [Alan Cruikshanks' guide on setting up Git](https://github.com/Cruikshanks/mac-setup/blob/main/git.md)
 
-Later on, you will need:
-
-* Access to push (make changes) to your repository - contact an existing member of the team.
-* A command line tool such as Terminal on Mac (built in) or [git bash](https://gitforwindows.org/) on Windows
-* A text editor such as [Visual Studio Code](https://code.visualstudio.com/)
-* A means to upload to GitHub. You can use the command line (this guide assumes that's what you're using), or an app such as [GitHub Desktop](https://desktop.github.com/).
-
-Once you have these, then you can set up Git on your machine:
-
-* Install XCode Command Line tools. To trigger this, open Terminal and type `git --version` (which prompts you to install the tool) or `xcode-select --install`
-* Certain actions, such as pushing code to GitHub, will prompt you to log in. If this is your first time doing so, you'll need to set up a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or use an alternative method of logging in. When prompted for a password, you can then use the token you have generated instead. Keep this private to yourself.
-* Navigate to the root folder in your command line / terminal with `cd ~`
-* Create and navigate to a projects folder: `mkdir projects` and `cd projects`
-* Copy the latest code from the repository you're working with. For example, `git clone https://github.com/andrewhick/qa-test.git`
-* Navigate to the repository folder: `cd qa-test`
-
-You should now be ready to start work on a repository.
-
-## Getting started with Git
+## Getting started with Git processes
 
 If you're new to GitHub then the [GitHub Hello World tutorial](https://guides.github.com/activities/hello-world/) is worth doing to understand the basic process.
 
+You could then set up your own personal repository to test out things like commits, pushes and pull requests.
+
+## Getting started with GitHub in real life
+
+To start contributing to a project, you will need to identify which repository you plan to work on. Each repository (repo) and organisation has different access settings. When you work for a company, you will usually need to be added to that organisation on GitHub to push to its repositories - your development team should know who can grant you access to this.
+
+### Cloning the repository to your computer
+
+To clone (copy) the repository to your computer and enable you to work on it:
+
+* Navigate to your projects folder using `cd ~/projects`
+* Clone the latest code from the repository you're working with. You can get the URL from the Code menu on the front page of your repository. For example, `git clone https://github.com/andrewhick/reference.git`
+* Navigate to the repository folder: `cd reference`
+
+You should now be ready to start work on a repository.
 
 ## Some principles
 
-* [Work in the open by default](https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open).
 * But - do NOT publish usernames, user data, keys and passwords on GitHub.
 * Everyone makes mistakes, so always get a colleague to review your pull requests.
 
 ## Updating your code through GitHub
+
+Before you start, it's vital that you never publish user data, keys and passwords on GitHub. GitHub is very good at remembering all versions of code, so even if you correct a mistake later, login details could still exist in old versions of your code that are published online.
 
 These are the most common steps for updating a test repository, using the command prompt. The examples assume that you're working on a branch called `add-accessibility-page` in the `qa-test` repository, which is in your local `projects` folder.
 
@@ -115,15 +121,15 @@ These are the most common steps for updating a test repository, using the comman
 Start the command prompt, navigate to your project folder and pull the code from the repository:
 
 ```bash
-cd projects/qa-test
+cd projects/reference
 git pull
 ```
 
-This doesn't overwrite any code you've already written on your machine. If you don't do this then you're much more likely to have conflicts to deal with later.
+This gives you the latest code without overwriting any new code you've already written on your machine. If you don't pull code before you start work then you're much more likely to have conflicts to deal with later - which is manageable and sometimes inevitable, but fiddly.
 
 ### Set up a new branch
 
-Think of a descriptive name for the branch based on what you're planning to work on, for example, "add-accessibility-page".
+Think of a descriptive name for the branch based on what you're planning to work on, for example, "add-accessibility-page". It is good practice to stick to what you plan to do while using this branch.
 
 The easiest way to create a branch is:
 
@@ -131,9 +137,9 @@ The easiest way to create a branch is:
 git checkout -b add-accessibility-page
 ```
 
-When you next commit and push upstream, this will create a copy of that branch on GitHub.
+When you next commit and push the code to GitHub, this will create a copy of that branch there.
 
-If you've already created the branch via GitHub, then you'll need to ensure that the changes you make on your machine stay in sync with the changes on the same branch in Git:
+If, instead, you've already created the branch via the GitHub website, then you'll need to ensure that the changes you make on your machine stay in sync with the changes on the same branch in Git:
 
 ```bash
 git checkout -b add-accessibility-page
@@ -145,48 +151,73 @@ The `git pull` in the middle is useful because it prompts you to do the "set ups
 
 ### Write your code
 
-Write your code, saving regularly to your local machine. When you've reached a natural break, then you can commit (save) the changes and push them to Git.
+Write your code, saving regularly to your local machine - it's a good idea to have autosave turned on in your code editor.
+
+Try to write code in logical units, so for example if you're working on fixing headings on a page, then just fix the headings in that commit and try to avoid fixing other errors that you spot at the same time - they should be in a separate commit. Your commit can be as small as a typo correction, or a whole new module of code.
+
+Work from the principle that each time you commit code, your code will still be "complete" or "shippable", even if not all the features are there yet - try to avoid leaving "TO DO" markers everywhere.
 
 At regular intervals, it's useful to check the status of what's going to be committed. `git status` is always useful if you're lost.
 
-A common mistake is to forget to add any new files to the commit. If you’ve created any files, add them.  If you don't do this, the new files won't be committed.
+## Commit and push your code
 
-The following steps add any new files, check the status,  commit the changes with a message and then push the code to Git. You don't have to keep checking the status, but it's useful to see where you are the first few times:
+When you've finished a "thing", however small or large, then you can commit (save) the changes. 
+
+Firstly check where you are:
 
 ```bash
-git add -A
-git status
-git commit -m "Add a new accessibility page"
-git push -u origin add-accessibility-page
 git status
 ```
 
-Some abbreviations:
+This tells you which files have been changed and which can be added to the commit. You'll then need to add files to the next commit (it is easy to forget to do this!) Usually you will want to add all files to your commit, but sometimes, some configuration files (for example Gemfile.lock if you're working with Ruby) can get added without you wanting them.
 
-* `-A` means "all files"
-* `-a` means "all modified or deleted files"
-* `.` means "any changed files"
+Then add the files using any of the following methods:
+
+```bash
+git add . // adds all new or changed files for the commit
+git add new-page.html // only adds new-page.html to the commit
+git add foldername // only adds everything in the foldername folder
+```
+
+Now you are ready to commit the code on your computer. Use `git status` again to check what will be in your next commit. Then do the commit and add a message with `-m`:
+
+```bash
+git commit -m "Add a new accessibility page"
+```
+
+If the commit was successful then you can push it to GitHub to allow other people to view and comment on it:
+
+```bash
+git push -u origin add-accessibility-page
+```
+
+W abbreviations:
+
+* `.` means "add any changed files"
+* `-A` means "add all files"
+* `-a` means "add all modified or deleted files"
+* `-m` is used to add a message to your commit
 * `-u` means "upstream" - this ensures that the new branch you've created gets copied to GitHub.
 
 If you want to commit all modified files at once and skip the `add` step, you can add a flag like `-a` to the commit, for example `git commit -am "Add a new accessibility page"`. However, this can make it easy for you to commit files that aren't part of your current work.
 
-### Create a pull request
+## Create a pull request
 
-A pull request (PR) is asking your colleagues if they're happy for you to pull your changes into the `main` branch of the repository. This must always be shippable, so it's your responsibility to ensure that the code works beforehand.
+A pull request (PR) is the way to ask your colleagues if they're happy for you to pull your changes into the `main` branch of the repository. This must always be shippable, so it's your responsibility to ensure that the code works beforehand.
 
-Before you raise a pull request, you therefore need to:
+Before you raise a pull request, depending on the type of repository, you may need to carry out some checks:
 
-* Ensure that all of your tests pass.
+* Ensure that all of your tests pass, if you're writing a test repository.
 * 'Lint' your code. This is like a spelling and grammar check that your code is good enough to go live with. How you do this depends on the framework you use. For Ruby-based frameworks we do this with Rubocop (`bundle exec rubocop`) which points out code issues and tells you how to fix them. You can also install inline linting tools in your text editor.
 * Remove any "work in progress" tags as they can cause any Continuous Integration built into GitHub to fail.
 
-If you've made any changes as a result, then commit and push them to your branch.
+If you've made any changes as a result, then add, commit and push them again to your branch.
 
 You can then:
 
-* Navigate to the branch on GitHub
+* Navigate to the branch on the GitHub website
 * Click "Compare and pull request"
-* Resolve any conflicts that appear
+* Resolve any conflicts that appear on the page
 * Add a brief comment explaining why you're making the changes
 * Review any automated checks that GitHub carries out on the repository. If they fail, then check the logs and discuss with a colleague if unsure.
 * Create the pull request
@@ -198,16 +229,23 @@ If your colleagues suggest changes, then you can make these, commit and push to 
 
 Once your colleagues are happy with the code and all automated checks pass, you can then `squash and merge` the code on the pull request page.
 
-You should then take the opportunity to delete the branch you worked on.
+You should then take the opportunity to delete the branch you worked on - the "Delete branch" option deletes it on GitHub.
 
-To help prevent the code getting out of sync on your local machine, you should then also switch to `main` or `master` and pull the latest code:
+To help prevent the code getting out of sync on your local machine, you should then also switch to `main` and pull the latest code:
 
 ```bash
 git checkout main
 git pull
 ```
 
-You should then switch to a new branch when you start a new piece of work.
+If you want to delete the branch on your computer too, you can list the branches currently on your machine, and delete any you don't need:
+
+```bash
+git branch -l
+git branch -d add-accessibility-page
+```
+
+You should then switch to a new branch when you start your next piece of work.
 
 ## Fixing errors
 

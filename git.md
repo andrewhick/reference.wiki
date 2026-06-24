@@ -6,8 +6,8 @@ Broadly what it helps you do is to:
 
 * create a copy (branch) of existing code
 * make changes to it
-* commit (save) the changes
-* push them back to GitHub
+* commit the changes - this saves the changes on your computer as a package of changes ready to copy them to GitHub
+* push (copy) the changes back to GitHub - this makes your work public
 * get the changes reviewed by raising a "pull request"
 * merge the changes into the main code branch
 
@@ -17,30 +17,88 @@ Some terminology:
 * **GitHub** is the website which shows everyone's code, and manages pull requests.
 * **GitHub Desktop** is the (optional) desktop app that makes it easier to work with your project without using the command prompt.
 
-## Setup
+## Mac setup
 
-If you're new to GitHub then the [GitHub Hello World tutorial](https://guides.github.com/activities/hello-world/) is worth doing.
+Before you do anything, this guide assumes that you have a Mac with enough permissions to install things on it - often referred to as a developer build.
 
-You will need:
+I've written a separate guide on [setting up a Mac for coding](setup). Follow the steps in the "Initial installs" section before continuing on this page.  In particular, install these first:
 
-* An Mac or PC with enough rights to install things on it
-* On a Mac, it's worth installing [Homebrew](https://brew.sh/) first, to make it easier to install lots of other things.
-* A [GitHub](https://github.com/) account
-* Access to push to your repository - contact an existing member of the team.
+* Homebrew
+* a code editor such as Visual Studio Code
+* XCode Command Line Tools
+
+and you'll need to make sure Terminal is working.
+
+Open Terminal, create a "projects" folder in your home directory and navigate to it using the `cd` (change directory) and `mkdir` (make directory) commands:
+
+```zsh
+cd ~
+mkdir projects
+cd projects
+```
+
+## GitHub account
+
+Sign up for a GitHub account on [GitHub.com](https://github.com/). It's sensible to start with a personal email address, so that you can continue to use your GitHub account if you move to a different organisation.
+
+### Hidden user name
+
+As almost everything on GitHub can be public, you need to make sure that your email address is not made public when you push code to GitHub.
+
+GitHub therefore provides you with a "no reply" email address which replaces your own address in public. This is in a format like 12345678+username@users.noreply.github.com. To set this up:
+
+* Go to [GitHub email settings](https://github.com/settings/emails) (or go to your avatar in GitHub, and go to Settings then Emails from there)
+* Turn on "Keep my email addresses private"
+* Make a note of the email address in this section as you'll need it to continue setup.
+
+## Git setup
+
+Once XCode Command Line Tools and Homebrew are installed, you can install Git using:
+
+```zsh
+brew install git
+```
+Once Git is installed, set up your username and password:
+
+```zsh
+git config --global user.name "Brian Butterfield"
+git config --global user.email "12345678+brianbutterfield@users.noreply.github.com"
+```
+
+## To do - rewrite from here
+
+*** 
+
+
+* Open Terminal
+
+** TO DO - write up the important steps here.
+
+[Atlassian's guide on installing Git](https://www.atlassian.com/git/tutorials/install-git)
+[Alan Cruikshanks' guide on setting up Git](https://github.com/Cruikshanks/mac-setup/blob/main/git.md)
+
+Later on, you will need:
+
+* Access to push (make changes) to your repository - contact an existing member of the team.
 * A command line tool such as Terminal on Mac (built in) or [git bash](https://gitforwindows.org/) on Windows
 * A text editor such as [Visual Studio Code](https://code.visualstudio.com/)
-* A means to upload to GitHub. You can use the command line directly, or an app such as [GitHub Desktop](https://desktop.github.com/).
+* A means to upload to GitHub. You can use the command line (this guide assumes that's what you're using), or an app such as [GitHub Desktop](https://desktop.github.com/).
 
-Once you have these, then:
+Once you have these, then you can set up Git on your machine:
 
-* [Install and set up Git on your machine](https://www.atlassian.com/git/tutorials/install-git). Alternatively, there are some useful [Mac-specific setup instructions from Alan Cruikshanks](https://github.com/Cruikshanks/mac-setup/blob/main/git.md).
-* Certain actions, such as pushing code to GitHub, will prompt you to log in. If this is your first time doing so, you'll need to set up a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or use an alternative method of logging in. When prompted for a password, use the token you have generated instead.
+* Install XCode Command Line tools. To trigger this, open Terminal and type `git --version` (which prompts you to install the tool) or `xcode-select --install`
+* Certain actions, such as pushing code to GitHub, will prompt you to log in. If this is your first time doing so, you'll need to set up a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) or use an alternative method of logging in. When prompted for a password, you can then use the token you have generated instead. Keep this private to yourself.
 * Navigate to the root folder in your command line / terminal with `cd ~`
 * Create and navigate to a projects folder: `mkdir projects` and `cd projects`
 * Copy the latest code from the repository you're working with. For example, `git clone https://github.com/andrewhick/qa-test.git`
 * Navigate to the repository folder: `cd qa-test`
 
 You should now be ready to start work on a repository.
+
+## Getting started with Git
+
+If you're new to GitHub then the [GitHub Hello World tutorial](https://guides.github.com/activities/hello-world/) is worth doing to understand the basic process.
+
 
 ## Some principles
 

@@ -55,6 +55,13 @@ GitHub therefore provides you with a "no reply" email address which replaces you
 * Turn on "Keep my email addresses private"
 * Make a note of the email address in this section as you'll need it to continue setup.
 
+### Organisation access
+
+To access your organisation you may need to:
+
+* add your work email address as your primary GitHub email address - you can still also use your personal address
+* ask your organisation's engineering team to add you to the organisation on GitHub
+
 ## Git setup
 
 Once XCode Command Line Tools and Homebrew are installed, you can install Git in Terminal using:

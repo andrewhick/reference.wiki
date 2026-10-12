@@ -374,6 +374,20 @@ e - manually edit the current hunk
 ? - print help
 ```
 
+### Pull from someone else's fork
+
+If someone else has made a change on their own fork (copy) of your repository, then pull their code using:
+
+```bash
+git remote add other <forked-repo-url>
+git fetch other
+```
+
+You can then checkout their code, for example `git checkout other/their-branch-name`
+
+[Guidance on pulling from other forks on Stack Overflow](https://stackoverflow.com/questions/42156971/git-pull-from-someone-elses-fork)
+
+
 ### Co-author a commit
 
 To add an author to a commit, add their publicly-shareable email address to the commit message separated by two empty lines like this:

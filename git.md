@@ -285,6 +285,14 @@ To overwrite the previous commit and change the message:
 git commit --amend -m "This is the new commit message"
 ```
 
+### Split up the last commit:
+
+```bash
+git reset HEAD~
+```
+
+then add the files you want to each commit and re-commit.
+
 ### Force push
 
 If you have pushed too much in one go and want to revert some changes, Git will not let you push the reverted changes automatically and will return an error such as "Updates were rejected because the tip of your current branch is behind its remote counterpart."

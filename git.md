@@ -326,6 +326,17 @@ git fetch origin
 git reset --hard origin/main
 ```
 
+### Delete and restore the local branch
+
+If a hard reset still causes issues then you can completely delete your local branch and restore it from the online version:
+
+```bash
+git checkout main
+git branch -d your-branch-name
+git pull
+git checkout your-branch-name
+```
+
 ### Ensure you can run Code from the shell (Terminal)
 
 When carrying out certain commands, like rebase, you may get an error as follows:

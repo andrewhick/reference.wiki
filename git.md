@@ -326,6 +326,10 @@ git fetch origin
 git reset --hard origin/main
 ```
 
+### Cancel a rebase
+
+By pulling code you may have triggered an interactive rebase, where Git prompts you to merge conflicting files between your computer and the online origin. This may persist even after a hard reset. If you already know that the online version is correct then you can abort the rebase with `git rebase --abort`. Git may also prompt you to amend or continue the rebase if you want to.
+
 ### Delete and restore the local branch
 
 If a hard reset still causes issues then you can completely delete your local branch and restore it from the online version:
